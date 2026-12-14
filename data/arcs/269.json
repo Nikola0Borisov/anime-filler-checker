@@ -1,0 +1,83 @@
+{
+  "mal_id": 269,
+  "title": "Bleach",
+  "numbering": "absolute",
+  "source": "Compiled by hand from common episode guides; not yet checked against a wiki.",
+  "arcs": [
+    {
+      "name": "Agent of the Shinigami",
+      "start": 1,
+      "end": 20
+    },
+    {
+      "name": "Soul Society: The Sneak Entry",
+      "start": 21,
+      "end": 41
+    },
+    {
+      "name": "Soul Society: The Rescue",
+      "start": 42,
+      "end": 63
+    },
+    {
+      "name": "The Bount",
+      "start": 64,
+      "end": 109
+    },
+    {
+      "name": "Arrancar: The Arrival",
+      "start": 110,
+      "end": 131
+    },
+    {
+      "name": "Arrancar: The Hueco Mundo Sneak Entry",
+      "start": 132,
+      "end": 151
+    },
+    {
+      "name": "Arrancar: The Fierce Fight",
+      "start": 152,
+      "end": 167
+    },
+    {
+      "name": "The New Captain Shūsuke Amagai",
+      "start": 168,
+      "end": 189
+    },
+    {
+      "name": "Arrancar vs. Shinigami",
+      "start": 190,
+      "end": 205
+    },
+    {
+      "name": "Past: Turn Back the Pendulum",
+      "start": 206,
+      "end": 212
+    },
+    {
+      "name": "Arrancar: Decisive Battle of Karakura",
+      "start": 213,
+      "end": 229
+    },
+    {
+      "name": "Zanpakutō: The Alternate Tale",
+      "start": 230,
+      "end": 265
+    },
+    {
+      "name": "Arrancar: Downfall",
+      "start": 266,
+      "end": 316
+    },
+    {
+      "name": "Gotei 13 Invading Army",
+      "start": 317,
+      "end": 342
+    },
+    {
+      "name": "The Lost Agent",
+      "start": 343,
+      "end": 366
+    }
+  ]
+}

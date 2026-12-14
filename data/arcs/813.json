@@ -1,0 +1,88 @@
+{
+  "mal_id": 813,
+  "title": "Dragon Ball Z",
+  "numbering": "absolute",
+  "source": "Compiled by hand from common episode guides; not yet checked against a wiki.",
+  "arcs": [
+    {
+      "name": "Saiyan Saga",
+      "start": 1,
+      "end": 35
+    },
+    {
+      "name": "Namek Saga",
+      "start": 36,
+      "end": 67
+    },
+    {
+      "name": "Captain Ginyu Saga",
+      "start": 68,
+      "end": 74
+    },
+    {
+      "name": "Frieza Saga",
+      "start": 75,
+      "end": 107
+    },
+    {
+      "name": "Garlic Jr. Saga",
+      "start": 108,
+      "end": 117
+    },
+    {
+      "name": "Trunks Saga",
+      "start": 118,
+      "end": 125
+    },
+    {
+      "name": "Androids Saga",
+      "start": 126,
+      "end": 139
+    },
+    {
+      "name": "Imperfect Cell Saga",
+      "start": 140,
+      "end": 152
+    },
+    {
+      "name": "Perfect Cell Saga",
+      "start": 153,
+      "end": 165
+    },
+    {
+      "name": "Cell Games Saga",
+      "start": 166,
+      "end": 194
+    },
+    {
+      "name": "Great Saiyaman Saga",
+      "start": 195,
+      "end": 209
+    },
+    {
+      "name": "World Tournament Saga",
+      "start": 210,
+      "end": 219
+    },
+    {
+      "name": "Babidi Saga",
+      "start": 220,
+      "end": 231
+    },
+    {
+      "name": "Majin Buu Saga",
+      "start": 232,
+      "end": 253
+    },
+    {
+      "name": "Fusion Saga",
+      "start": 254,
+      "end": 275
+    },
+    {
+      "name": "Kid Buu Saga",
+      "start": 276,
+      "end": 291
+    }
+  ]
+}

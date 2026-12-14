@@ -1,0 +1,113 @@
+{
+  "mal_id": 6702,
+  "title": "Fairy Tail",
+  "numbering": "absolute",
+  "source": "https://fairytail.fandom.com/wiki/Story_Arcs",
+  "arcs": [
+    {
+      "name": "Macao",
+      "start": 1,
+      "end": 2
+    },
+    {
+      "name": "Daybreak",
+      "start": 3,
+      "end": 4
+    },
+    {
+      "name": "Lullaby",
+      "start": 5,
+      "end": 10
+    },
+    {
+      "name": "Galuna Island",
+      "start": 11,
+      "end": 20
+    },
+    {
+      "name": "Phantom Lord",
+      "start": 21,
+      "end": 29
+    },
+    {
+      "name": "Loke",
+      "start": 30,
+      "end": 32
+    },
+    {
+      "name": "Tower of Heaven",
+      "start": 33,
+      "end": 40
+    },
+    {
+      "name": "Battle of Fairy Tail",
+      "start": 41,
+      "end": 51
+    },
+    {
+      "name": "Oración Seis",
+      "start": 52,
+      "end": 68
+    },
+    {
+      "name": "Daphne",
+      "start": 69,
+      "end": 75
+    },
+    {
+      "name": "Edolas",
+      "start": 76,
+      "end": 95
+    },
+    {
+      "name": "Tenrou Island",
+      "start": 96,
+      "end": 122
+    },
+    {
+      "name": "X791",
+      "start": 123,
+      "end": 124
+    },
+    {
+      "name": "Key of the Starry Sky",
+      "start": 125,
+      "end": 150
+    },
+    {
+      "name": "Grand Magic Games",
+      "start": 151,
+      "end": 203
+    },
+    {
+      "name": "Eclipse Celestial Spirits",
+      "start": 204,
+      "end": 226
+    },
+    {
+      "name": "Sun Village",
+      "start": 227,
+      "end": 233
+    },
+    {
+      "name": "Tartaros",
+      "start": 234,
+      "end": 265
+    },
+    {
+      "name": "Zerø",
+      "start": 266,
+      "end": 275
+    },
+    {
+      "name": "Avatar",
+      "start": 276,
+      "end": 284
+    },
+    {
+      "name": "Alvarez Empire",
+      "start": 285,
+      "end": 328
+    }
+  ]
+}

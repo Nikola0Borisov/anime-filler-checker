@@ -1,0 +1,118 @@
+{
+  "mal_id": 20,
+  "title": "Naruto",
+  "numbering": "absolute",
+  "source": "https://naruto.fandom.com/wiki/Category:Arcs",
+  "arcs": [
+    {
+      "name": "Land of Waves",
+      "start": 1,
+      "end": 19
+    },
+    {
+      "name": "Chūnin Exams",
+      "start": 20,
+      "end": 67
+    },
+    {
+      "name": "Konoha Crush",
+      "start": 68,
+      "end": 80
+    },
+    {
+      "name": "Search for Tsunade",
+      "start": 81,
+      "end": 100
+    },
+    {
+      "name": "Land of Tea Escort Mission",
+      "start": 102,
+      "end": 106
+    },
+    {
+      "name": "Sasuke Recovery Mission",
+      "start": 107,
+      "end": 135
+    },
+    {
+      "name": "Land of Rice Fields Investigation",
+      "start": 136,
+      "end": 141
+    },
+    {
+      "name": "Mizuki Tracking Mission",
+      "start": 142,
+      "end": 147
+    },
+    {
+      "name": "Bikōchū Search Mission",
+      "start": 148,
+      "end": 151
+    },
+    {
+      "name": "Kurosuki Family Removal Mission",
+      "start": 152,
+      "end": 157
+    },
+    {
+      "name": "Gosunkugi Capture Mission",
+      "start": 159,
+      "end": 160
+    },
+    {
+      "name": "Cursed Warrior Extermination",
+      "start": 162,
+      "end": 167
+    },
+    {
+      "name": "Kaima Capture Mission",
+      "start": 169,
+      "end": 173
+    },
+    {
+      "name": "Buried Gold Excavation",
+      "start": 175,
+      "end": 176
+    },
+    {
+      "name": "Star Guard Mission",
+      "start": 178,
+      "end": 183
+    },
+    {
+      "name": "Peddlers Escort Mission",
+      "start": 187,
+      "end": 191
+    },
+    {
+      "name": "Third Great Beast",
+      "start": 195,
+      "end": 196
+    },
+    {
+      "name": "Konoha Plans Recapture",
+      "start": 197,
+      "end": 201
+    },
+    {
+      "name": "Yakumo Kurama Rescue",
+      "start": 203,
+      "end": 207
+    },
+    {
+      "name": "Gantetsu Escort Mission",
+      "start": 209,
+      "end": 212
+    },
+    {
+      "name": "Menma Memory Search",
+      "start": 213,
+      "end": 215
+    },
+    {
+      "name": "Sunagakure Support Mission",
+      "start": 216,
+      "end": 220
+    }
+  ]
+}

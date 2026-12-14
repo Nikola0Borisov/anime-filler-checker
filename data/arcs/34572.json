@@ -1,0 +1,59 @@
+{
+  "mal_id": 34572,
+  "title": "Black Clover",
+  "numbering": "absolute",
+  "source": "https://blackclover.fandom.com/wiki/List_of_Story_Arcs",
+  "note": "Episodes after 170 are the second season, numbered on from the first.",
+  "arcs": [
+    {
+      "name": "Magic Knights Entrance",
+      "start": 1,
+      "end": 13
+    },
+    {
+      "name": "Dungeon Exploration",
+      "start": 14,
+      "end": 19
+    },
+    {
+      "name": "Royal Capital Assault",
+      "start": 20,
+      "end": 27
+    },
+    {
+      "name": "Eye of the Midnight Sun Encounter",
+      "start": 28,
+      "end": 39
+    },
+    {
+      "name": "Seabed Temple",
+      "start": 40,
+      "end": 51
+    },
+    {
+      "name": "Witches' Forest",
+      "start": 52,
+      "end": 65
+    },
+    {
+      "name": "Royal Knights",
+      "start": 66,
+      "end": 96
+    },
+    {
+      "name": "Elf Reincarnation",
+      "start": 97,
+      "end": 157
+    },
+    {
+      "name": "Heart Kingdom Joint Struggle",
+      "start": 158,
+      "end": 167
+    },
+    {
+      "name": "Spade Kingdom Raid",
+      "start": 168,
+      "end": 181
+    }
+  ]
+}

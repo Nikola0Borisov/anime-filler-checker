@@ -1,0 +1,138 @@
+{
+  "mal_id": 34566,
+  "title": "Boruto: Naruto Next Generations",
+  "numbering": "absolute",
+  "source": "https://naruto.fandom.com/wiki/Category:Arcs",
+  "arcs": [
+    {
+      "name": "Academy Entrance",
+      "start": 1,
+      "end": 15
+    },
+    {
+      "name": "Sarada Uchiha",
+      "start": 19,
+      "end": 24
+    },
+    {
+      "name": "School Trip",
+      "start": 25,
+      "end": 32
+    },
+    {
+      "name": "Graduation Exams",
+      "start": 34,
+      "end": 37
+    },
+    {
+      "name": "Genin Mission",
+      "start": 40,
+      "end": 42
+    },
+    {
+      "name": "Byakuya Gang",
+      "start": 43,
+      "end": 47
+    },
+    {
+      "name": "Versus Momoshiki",
+      "start": 51,
+      "end": 66
+    },
+    {
+      "name": "Chōchō",
+      "start": 67,
+      "end": 69
+    },
+    {
+      "name": "Mitsuki's Disappearance",
+      "start": 71,
+      "end": 92
+    },
+    {
+      "name": "Parent and Child Day",
+      "start": 93,
+      "end": 95
+    },
+    {
+      "name": "Jūgo",
+      "start": 98,
+      "end": 103
+    },
+    {
+      "name": "Steam Ninja Scrolls",
+      "start": 106,
+      "end": 111
+    },
+    {
+      "name": "Konohamaru's Love",
+      "start": 116,
+      "end": 119
+    },
+    {
+      "name": "One-Tail Escort",
+      "start": 120,
+      "end": 126
+    },
+    {
+      "name": "Time Slip",
+      "start": 128,
+      "end": 136
+    },
+    {
+      "name": "Mujina Bandits",
+      "start": 141,
+      "end": 151
+    },
+    {
+      "name": "Kara Actuation",
+      "start": 157,
+      "end": 175
+    },
+    {
+      "name": "Ao",
+      "start": 178,
+      "end": 187
+    },
+    {
+      "name": "Kawaki: Kara Clash",
+      "start": 188,
+      "end": 205
+    },
+    {
+      "name": "Kawaki: Ōtsutsuki Awakening",
+      "start": 206,
+      "end": 220
+    },
+    {
+      "name": "Chūnin Re-Examination",
+      "start": 221,
+      "end": 230
+    },
+    {
+      "name": "Great Sea Battle of Kirigakure",
+      "start": 233,
+      "end": 255
+    },
+    {
+      "name": "Kawaki & Himawari Academy",
+      "start": 261,
+      "end": 273
+    },
+    {
+      "name": "Labyrinth Game",
+      "start": 274,
+      "end": 281
+    },
+    {
+      "name": "Sasuke Retsuden",
+      "start": 282,
+      "end": 286
+    },
+    {
+      "name": "Code's Assault",
+      "start": 287,
+      "end": 293
+    }
+  ]
+}

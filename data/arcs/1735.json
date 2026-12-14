@@ -1,0 +1,173 @@
+{
+  "mal_id": 1735,
+  "title": "Naruto Shippuden",
+  "numbering": "absolute",
+  "source": "https://naruto.fandom.com/wiki/Category:Arcs",
+  "arcs": [
+    {
+      "name": "Kazekage Rescue Mission",
+      "start": 1,
+      "end": 32
+    },
+    {
+      "name": "Tenchi Bridge Reconnaissance",
+      "start": 33,
+      "end": 53
+    },
+    {
+      "name": "Twelve Guardian Ninja",
+      "start": 54,
+      "end": 71
+    },
+    {
+      "name": "Akatsuki Suppression Mission",
+      "start": 72,
+      "end": 88
+    },
+    {
+      "name": "Three-Tails' Appearance",
+      "start": 89,
+      "end": 112
+    },
+    {
+      "name": "Itachi Pursuit Mission",
+      "start": 113,
+      "end": 118
+    },
+    {
+      "name": "Kakashi Gaiden",
+      "start": 119,
+      "end": 120
+    },
+    {
+      "name": "Itachi Pursuit Mission",
+      "start": 121,
+      "end": 126
+    },
+    {
+      "name": "Tale of Jiraiya the Gallant",
+      "start": 127,
+      "end": 133
+    },
+    {
+      "name": "Fated Battle Between Brothers",
+      "start": 134,
+      "end": 143
+    },
+    {
+      "name": "Six-Tails Unleashed",
+      "start": 144,
+      "end": 151
+    },
+    {
+      "name": "Pain's Assault",
+      "start": 152,
+      "end": 175
+    },
+    {
+      "name": "Past Arc: The Locus of Konoha",
+      "start": 176,
+      "end": 196
+    },
+    {
+      "name": "Five Kage Summit",
+      "start": 197,
+      "end": 214
+    },
+    {
+      "name": "Fourth Shinobi World War: Countdown",
+      "start": 215,
+      "end": 222
+    },
+    {
+      "name": "Paradise Life on a Boat",
+      "start": 223,
+      "end": 242
+    },
+    {
+      "name": "Fourth Shinobi World War: Countdown",
+      "start": 243,
+      "end": 256
+    },
+    {
+      "name": "Fourth Shinobi World War: Confrontation",
+      "start": 261,
+      "end": 289
+    },
+    {
+      "name": "Power",
+      "start": 290,
+      "end": 295
+    },
+    {
+      "name": "Fourth Shinobi World War: Confrontation",
+      "start": 296,
+      "end": 321
+    },
+    {
+      "name": "Fourth Shinobi World War: Climax",
+      "start": 322,
+      "end": 348
+    },
+    {
+      "name": "Kakashi's Anbu Arc",
+      "start": 349,
+      "end": 361
+    },
+    {
+      "name": "Fourth Shinobi World War: Climax",
+      "start": 362,
+      "end": 375
+    },
+    {
+      "name": "Birth of the Ten-Tails' Jinchūriki",
+      "start": 378,
+      "end": 393
+    },
+    {
+      "name": "In Naruto's Footsteps: The Friends' Paths",
+      "start": 394,
+      "end": 413
+    },
+    {
+      "name": "Birth of the Ten-Tails' Jinchūriki",
+      "start": 414,
+      "end": 431
+    },
+    {
+      "name": "Jiraiya Shinobi Handbook",
+      "start": 432,
+      "end": 450
+    },
+    {
+      "name": "Itachi Shinden",
+      "start": 451,
+      "end": 457
+    },
+    {
+      "name": "Kaguya Ōtsutsuki Strikes",
+      "start": 458,
+      "end": 479
+    },
+    {
+      "name": "Childhood",
+      "start": 480,
+      "end": 483
+    },
+    {
+      "name": "Sasuke Shinden",
+      "start": 484,
+      "end": 488
+    },
+    {
+      "name": "Shikamaru Hiden",
+      "start": 489,
+      "end": 493
+    },
+    {
+      "name": "Konoha Hiden",
+      "start": 494,
+      "end": 500
+    }
+  ]
+}

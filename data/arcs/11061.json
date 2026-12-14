@@ -1,0 +1,43 @@
+{
+  "mal_id": 11061,
+  "title": "Hunter x Hunter (2011)",
+  "numbering": "absolute",
+  "source": "Compiled by hand from common episode guides; not yet checked against a wiki.",
+  "arcs": [
+    {
+      "name": "Hunter Exam",
+      "start": 1,
+      "end": 21
+    },
+    {
+      "name": "Zoldyck Family",
+      "start": 22,
+      "end": 26
+    },
+    {
+      "name": "Heavens Arena",
+      "start": 27,
+      "end": 36
+    },
+    {
+      "name": "Yorknew City",
+      "start": 37,
+      "end": 58
+    },
+    {
+      "name": "Greed Island",
+      "start": 59,
+      "end": 75
+    },
+    {
+      "name": "Chimera Ant",
+      "start": 76,
+      "end": 136
+    },
+    {
+      "name": "13th Hunter Chairman Election",
+      "start": 137,
+      "end": 148
+    }
+  ]
+}
