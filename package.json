@@ -1,13 +1,15 @@
 {
   "name": "anime-filler-checker",
-  "version": "1.0.0",
-  "description": "Stremio Enhanced plugin: Canon / Mixed / Filler / Recap badges, story arcs and quick filters for anime episode lists.",
+  "version": "2.0.0",
+  "description": "Stremio addon: Canon / Mixed / Filler / Recap and story arc of every anime episode, shown in its stream list.",
   "private": true,
   "license": "MIT",
+  "main": "src/server.js",
   "scripts": {
+    "start": "node src/server.js",
     "test": "node --test test/"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=20"
   }
 }
