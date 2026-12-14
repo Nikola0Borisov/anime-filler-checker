@@ -5,30 +5,10 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 
-const Core = require('../anime-filler-checker.plugin.js');
+const Core = require('../src/core.js');
 
 const fixture = (name) => fs.readFileSync(path.join(__dirname, 'fixtures', name), 'utf8');
 const json = (name) => JSON.parse(fixture(name));
-
-test('filters admit the right classifications', () => {
-    const table = {
-        'all': ['canon', 'mixed', 'filler', 'recap', 'unknown'],
-        'hide-filler': ['canon', 'mixed', 'unknown'],
-        'canon-only': ['canon', 'unknown'],
-        'filler-only': ['filler', 'recap'],
-    };
-    for (const [filter, admitted] of Object.entries(table)) {
-        for (const c of Core.CLASSIFICATIONS) {
-            assert.equal(Core.filterAdmits(filter, c), admitted.includes(c), `${filter} / ${c}`);
-        }
-    }
-});
-
-test('Hide Filler and Filler Only are exact complements (ignoring Mixed/Canon/Unknown split)', () => {
-    for (const c of Core.CLASSIFICATIONS) {
-        assert.notEqual(Core.filterAdmits('hide-filler', c), Core.filterAdmits('filler-only', c), c);
-    }
-});
 
 test('classify merges Primary and Secondary Source', () => {
     assert.equal(Core.classify('canon', { filler: false, recap: true }), 'recap', 'recap beats AnimeFillerList');
@@ -190,23 +170,80 @@ test('parseWikipediaArcs only keeps rows labelled arc or saga', () => {
     assert.equal(Core.parseWikipediaArcs('no table'), null);
 });
 
-test('parseDetailRoute', () => {
-    assert.deepEqual(Core.parseDetailRoute('#/detail/series/tt0388629/tt0388629:1:5?season=3'), {
-        type: 'series', id: 'tt0388629', videoId: 'tt0388629:1:5', season: 3,
-    });
-    assert.deepEqual(Core.parseDetailRoute('#/detail/series/kitsu%3A11'), {
-        type: 'series', id: 'kitsu:11', videoId: null, season: null,
-    });
-    assert.equal(Core.parseDetailRoute('#/discover'), null);
-});
-
-test('summarize, seasonRangeLabel, isAiring, normalizeTitle', () => {
+test('summarize, isAiring, normalizeTitle', () => {
     assert.deepEqual(Core.summarize(['canon', 'canon', 'filler', 'weird']), { canon: 2, mixed: 0, filler: 1, recap: 0, unknown: 1 });
-    assert.equal(Core.seasonRangeLabel([9, 8, 8]), 'S8–S9');
-    assert.equal(Core.seasonRangeLabel([3]), 'S3');
     const now = Date.parse('2026-12-14');
     assert.equal(Core.isAiring([{ released: '2026-12-10' }], now), true);
     assert.equal(Core.isAiring([{ released: '2020-01-01' }], now), false);
     assert.equal(Core.normalizeTitle('Hunter × Hunter (2011)'), 'hunter x hunter 2011');
     assert.equal(Core.normalizeTitle('Pokémon: Ash &amp; Pikachu'), 'pokemon ash and pikachu');
+});
+
+test('parseStreamId accepts episodes of shows only', () => {
+    assert.deepEqual(Core.parseStreamId('series', 'tt0388629:21:1'), { showId: 'tt0388629', videoId: 'tt0388629:21:1' });
+    assert.deepEqual(Core.parseStreamId('series', 'kitsu:12:1000'), { showId: 'kitsu:12', videoId: 'kitsu:12:1000' });
+    assert.deepEqual(Core.parseStreamId('anime', 'kitsu:12:5'), { showId: 'kitsu:12', videoId: 'kitsu:12:5' });
+    assert.equal(Core.parseStreamId('movie', 'tt0111161'), null);
+    assert.equal(Core.parseStreamId('series', 'tt0388629'), null);
+    assert.equal(Core.parseStreamId('series', 'kitsu:12'), null);
+    assert.equal(Core.parseStreamId('series', 'yt_id:abc'), null);
+});
+
+test('config survives the install URL and falls back to defaults', () => {
+    const config = { arcs: false, overrides: 'tt0388629=one-piece, kitsu:11=naruto' };
+    assert.deepEqual(Core.decodeConfig(Core.encodeConfig(config)), config);
+    assert.deepEqual(Core.decodeConfig(''), Core.DEFAULT_CONFIG);
+    assert.deepEqual(Core.decodeConfig('not base64 json!'), Core.DEFAULT_CONFIG);
+    assert.deepEqual(Core.decodeConfig(Core.encodeConfig({ arcs: 'yes', overrides: 5 })), Core.DEFAULT_CONFIG, 'wrong types ignored');
+    assert.doesNotMatch(Core.encodeConfig(config), /[+/=]/, 'URL-safe');
+});
+
+const SHOW = {
+    name: 'Naruto',
+    link: 'https://www.animefillerlist.com/shows/naruto',
+    hasData: true,
+    complete: true,
+    errors: [],
+    episodes: [
+        { absolute: 25, classification: 'canon', label: 'S1E25' },
+        { absolute: 26, classification: 'filler', label: 'S1E26' },
+        { absolute: 27, classification: 'recap', label: 'S2E1' },
+        { absolute: 28, classification: 'mixed', label: 'S2E2' },
+    ],
+};
+
+test('nextWatchable skips Filler and Recap', () => {
+    assert.equal(Core.nextWatchable(SHOW.episodes, 26).absolute, 28);
+    assert.equal(Core.nextWatchable(SHOW.episodes, 28), null);
+    assert.equal(Core.nextWatchable(SHOW.episodes, null), null);
+});
+
+test('infoRow describes one episode', () => {
+    const arc = { name: 'Chūnin Exams', start: 20, end: 67 };
+    const filler = Core.infoRow(SHOW, { classification: 'filler', absolute: 26, label: 'S1E26', arc }, Core.DEFAULT_CONFIG);
+    assert.equal(filler.name, '🔴 FILLER');
+    assert.equal(filler.externalUrl, SHOW.link);
+    assert.equal(filler.title, filler.description);
+    assert.match(filler.description, /^Filler · episode 26$/m);
+    assert.match(filler.description, /Chūnin Exams \(ep 20–67\)/);
+    assert.match(filler.description, /Next canon: S2E2 \(ep 28\)/);
+
+    const noArcs = Core.infoRow(SHOW, { classification: 'canon', absolute: 25, label: 'S1E25', arc }, { arcs: false, overrides: '' });
+    assert.equal(noArcs.name, '🟢 CANON');
+    assert.doesNotMatch(noArcs.description, /Chūnin/);
+    assert.doesNotMatch(noArcs.description, /Next canon/, 'only Filler and Recap point onward');
+
+    const unlisted = Core.infoRow(SHOW, undefined, Core.DEFAULT_CONFIG);
+    assert.equal(unlisted.name, '⚪ NOT LISTED');
+
+    const loading = Core.infoRow({ ...SHOW, hasData: false, complete: false, episodes: [] }, undefined, Core.DEFAULT_CONFIG);
+    assert.match(loading.description, /Still checking/);
+
+    const partial = Core.infoRow({ ...SHOW, complete: false }, { classification: 'canon', absolute: 25, label: 'S1E25' }, Core.DEFAULT_CONFIG);
+    assert.match(partial.description, /Still checking MyAnimeList/);
+
+    assert.equal(Core.infoRow({ ...SHOW, hasData: false }, undefined, Core.DEFAULT_CONFIG), null, 'no data and nothing wrong: no row');
+    const failed = Core.infoRow({ ...SHOW, hasData: false, errors: ['AnimeFillerList timed out.'] }, undefined, Core.DEFAULT_CONFIG);
+    assert.match(failed.description, /⚠ AnimeFillerList timed out\./);
+    assert.equal(Core.infoRow(null, undefined, Core.DEFAULT_CONFIG), null);
 });
